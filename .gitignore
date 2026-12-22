@@ -1,0 +1,15 @@
+# Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Reports
+junit.xml
+tests-list.txt
+
+# Environment variables
+.env
+.env.*
